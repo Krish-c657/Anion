@@ -1,0 +1,9 @@
+{
+  "name": "Anion",
+  "description": "An AI-powered learning assistant that lets you chat with your sources and generate flashcards, inspired by NotebookLM.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
